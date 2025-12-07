@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Dive Cinema</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="moving-bg"></div>
+
+    <div class="scanlines"></div>
+
+    <div id="loader-overlay">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>LOADING ARCHIVES... <span id="load-percent">0%</span></p>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo" onclick="goHome()">DEEP DIVE <span class="blink">_</span></div>
+    </header>
+
+    <main id="main-container">
+        <section id="home-view" class="active">
+            <div class="search-bar">
+                <h2>// SELECT_TAPE</h2>
+                <p>Browse the archive below.</p>
+            </div>
+            <div class="movie-grid" id="movie-grid">
+            </div>
+        </section>
+
+        <section id="detail-view" class="hidden" style="opacity: 0;">
+            <button class="back-btn" onclick="goHome()">
+                &lt; RETURN_TO_ARCHIVE
+            </button>
+
+            <div class="movie-detail-container">
+                <div class="detail-image">
+                    <img id="detail-img" src="" alt="Movie Poster">
+                    <button class="style-toggle-btn" onclick="toggleGlitch()">
+                        [!] TOGGLE GLITCH MODE
+                    </button>
+                </div>
+
+                <div class="detail-info">
+                    <h1 id="detail-title">Movie Title</h1>
+                    <div class="meta-tags" id="detail-meta"></div>
+                    <p id="detail-desc">Movie summary goes here...</p>
+                    <a id="detail-link" href="#" target="_blank" class="watch-btn">
+                        WATCH_STREAM_V.1.0
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>SYSTEM STATUS: ONLINE | 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
